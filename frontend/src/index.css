@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.card-glass {
+  @apply rounded-2xl border border-white/10 bg-white/5 shadow-glass backdrop-blur;
+}
+
+.btn-primario {
+  @apply rounded-xl bg-teal-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-teal-400 transition;
+}
+
+.btn-secundario {
+  @apply rounded-xl border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-white hover:bg-white/10 transition;
+}
+
+.input-base {
+  @apply w-full rounded-xl border border-white/10 bg-slate-900/70 px-3 py-2 text-sm text-white outline-none focus:border-teal-400;
+}
+
+
+.btn-icono {
+  @apply inline-flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-slate-200 transition hover:bg-white/10 hover:text-white;
+}
+
+.btn-icono-danger {
+  @apply inline-flex h-9 w-9 items-center justify-center rounded-xl border border-red-400/30 bg-red-500/10 text-red-300 transition hover:bg-red-500/20;
+}
